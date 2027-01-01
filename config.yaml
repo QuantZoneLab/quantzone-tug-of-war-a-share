@@ -1,0 +1,6 @@
+market: [post_open, post_close, Open, Close, amount, rq_is_suspended, tick_vwap_price_925_1000]
+daily: [feat_fval_29, feat_fval_31, feat_fval_18, feat_fopr_24, feat_fyoy_17, feat_fimp_04, feat_tima_76, feat_dtpv_45]
+auction: [feat_l2ca_002, feat_l2ca_006, feat_l2ca_012, feat_l2ca_020]
+flow: [feat_l2mf_34, feat_l2mf_51, feat_l2mf_53, feat_l2mf_63, feat_l2mf_69, feat_l2mf_75]
+initial_equity: 100000000
+lags: [1, 2, 3, 6, 12, 24, 36, 60]
